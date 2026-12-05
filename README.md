@@ -1,13 +1,13 @@
 # SkiApp: Navegador de pistas y grabador GPS para esquiadores
 
-[![Última versión](https://img.shields.io/badge/Versi%C3%B3n-v4.1.1-0B5F63)](https://github.com/RHerAle/SkiApp-Releases/releases/tag/v4.1.1)
-[![Android](https://img.shields.io/badge/Android-8.0%2B%20(Oreo%20a%2016)-34D399?logo=android&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.1.1/SkiApp-v4.1.1.apk)
-[![iOS](https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.1.1/SkiApp-iOS-v4.1.1.ipa)
-[![Estaciones](https://img.shields.io/badge/Estaciones-82%20Integradas-0284C7)](https://github.com/RHerAle/SkiApp-Releases#cat%C3%A1logo-completo-de-82-estaciones-de-esqu%C3%AD)
+[![Última versión](https://img.shields.io/badge/Versi%C3%B3n-v4.2.0-0B5F63)](https://github.com/RHerAle/SkiApp-Releases/releases/tag/v4.2.0)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20(Oreo%20a%2016)-34D399?logo=android&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.2.0/SkiApp-v4.2.0.apk)
+[![iOS](https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.2.0/SkiApp-iOS-v4.2.0.ipa)
+[![Grafos](https://img.shields.io/badge/Grafos-83%20(82%20estaciones)-0284C7)](https://github.com/RHerAle/SkiApp-Releases#cat%C3%A1logo-completo-de-83-grafos-82-estaciones-y-red-de-demostraci%C3%B3n)
 [![Sin conexión](https://img.shields.io/badge/Sin%20conexi%C3%B3n-100%25%20A*-F59E0B)](https://github.com/RHerAle/SkiNav)
-[![Licencia de datos](https://img.shields.io/badge/Datos-ODbL--1.0-64748B)](https://opendatacommons.org/licenses/odbl/)
+[![Licencia de datos](https://img.shields.io/badge/Datos-ODbL--1.0%20%2B%20Copernicus-64748B)](https://opendatacommons.org/licenses/odbl/)
 
-> Navega por pistas y remontes con rutas calculadas por A*, consulta el estado meteorológico y las esperas de Ski Bus, registra tus descensos con telemetría GNSS y barométrica, y actualiza la aplicación vía GitHub Releases. Todo funciona sin cobertura ni consumo de datos móviles en 82 estaciones de España, Italia y Francia.
+> Navega por pistas y remontes con rutas calculadas por A*, consulta el estado meteorológico y las esperas de Ski Bus, registra tus descensos con telemetría GNSS y barométrica, y actualiza la aplicación vía GitHub Releases. Todo funciona sin cobertura ni consumo de datos móviles en 83 grafos: 82 estaciones reales en España, Italia, Francia y China, más una red de demostración.
 
 ---
 
@@ -20,6 +20,25 @@ En estaciones de esquí de gran extensión como Baqueira Beret, Les 3 Vallées, 
 4. **Horarios de Ski Bus:** Conectar sectores distantes mediante lanzaderas por carretera exige conocer la hora exacta de salida sin esperas bajo el frío.
 
 SkiApp resuelve estas situaciones en tu teléfono móvil sin requerir conexión de datos.
+
+---
+
+## Novedades de la versión 4.2.0
+
+SkiApp 4.2.0 regenera por completo la cartografía de todas las estaciones a partir de datos reales de OpenStreetMap y cotas de Copernicus GLO-30, incorpora Beidahu (China) hasta alcanzar 83 grafos, adapta la previsión meteorológica a la zona horaria y temporada de cada dominio y refuerza la robustez numérica de los motores `SkiNav` y `SkiTracker`.
+
+### Enlaces de descarga oficial
+
+* **Paquete Android:** [SkiApp-v4.2.0.apk](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.2.0/SkiApp-v4.2.0.apk) (5,14 MB, 5.142.802 bytes, SHA-256: `b946085225e3e8874a551d57a50e4eb4a2d17d28c36f44656b3d4e023792c31d`)
+* **Paquete iOS:** [SkiApp-iOS-v4.2.0.ipa](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.2.0/SkiApp-iOS-v4.2.0.ipa) (2,94 MB, 2.937.711 bytes, SHA-256: `6af5acff13e8354950b01f82c94256c842600284c144aaa20504a27ade20357a`)
+
+### Nuevas características y mejoras de la versión 4.2.0
+
+* **Regeneración completa de los 82 grafos de estaciones:** Reconstrucción íntegra desde OpenStreetMap con elevaciones reales del modelo Copernicus GLO-30, sin enlaces sintéticos de autobús ni desniveles estimados. Incluye la separación de dominios colindantes y la ampliación de las cajas de cobertura geográfica.
+* **Nueva estación Beidahu (Jilin, China):** Incorporación de Beidahu (`59,6 km` de pistas y 16 remontes, de `506 m` a `1.398 m`) con zona horaria `Asia/Shanghai` y calendario de temporada propio, sumando 83 grafos en total (82 estaciones reales y la red de demostración).
+* **Previsión por zona horaria, temporada y desnivel real:** Evaluación de horarios de remontes en la hora local de cada estación, aviso de poca nieve natural dentro de temporada sin cierre erróneo de pistas con nieve producida y cálculo de desnivel con signo (`+` y `−`) y sentido real en rutas.
+* **Pistas sin dificultad etiquetada y atribución de datos:** Las pistas de OpenStreetMap sin etiqueta de dificultad pasan a tratarse como dificultad máxima con trazo marrón en el mapa y en la leyenda. Se actualiza la atribución de licencias para incluir OpenStreetMap (ODbL 1.0) y Copernicus GLO-30.
+* **Endurecimiento numérico en `SkiNav` y `SkiTracker`:** Protección frente a valores `NaN` en el cálculo Haversine y caché de ubicaciones seleccionables en `SkiNav`, junto con saneado de lecturas no finitas en el clasificador de actividad de `SkiTracker`.
 
 ---
 
@@ -53,8 +72,8 @@ SkiApp 4.1.0 amplía las capacidades de la plataforma con la incorporación de l
 
 ### Nuevas características de la versión 4.1.0
 
-* **Pestaña Estaciones (5.ª pestaña en la barra inferior):** Catálogo interactivo de las 82 estaciones con pronóstico meteorológico en tiempo real (temperatura, velocidad del viento, rachas y espesor de nieve) obtenido de Open-Meteo, enlace de licencia conforme a sus términos y resumen de remontes abiertos previstos según condiciones meteorológicas y horarios habituales, sin requerir la carga en memoria del grafo completo. Permite ordenar por proximidad al esquiador o alfabéticamente.
-* **Detección automática de estación:** Detección de la estación en la que se encuentra el usuario mediante polígonos delimitadores y proximidad a remontes o pistas, cargando automáticamente el dominio esquiable sin necesidad de seleccionarlo a mano.
+* **Pestaña Estaciones (5.ª pestaña en la barra inferior):** Catálogo interactivo de las 82 estaciones con pronóstico meteorológico en tiempo real (temperatura, velocidad del viento, rachas y espesor de nieve) obtenido de Open-Meteo, enlace de licencia conforme a sus términos y resumen de remontes abiertos previstos según condiciones meteorológicas y horarios habituales, sin requerir la carga en memoria del grafo completo. Permite ordenar por proximidad al esquiador o por orden alfabético.
+* **Detección automática de estación:** Detección de la estación en la que se encuentra el usuario mediante polígonos delimitadores y proximidad a remontes o pistas, cargando de forma automática el dominio esquiable sin necesidad de seleccionarlo a mano.
 * **Pausa y reanudación de sesión:** Dos botones táctiles ergonómicos de 72 dp en la pantalla de grabación (Pausar/Reanudar en glaciar y Terminar con contorno suave). La pausa divide la sesión en tramos independientes en la traza y en los ficheros GPX exportados, evitando enlazar paradas con rectas ficticias.
 * **Supresión de ruido y deriva GPS en parado (`Acumulador`):** Filtrado que descarta fluctuaciones de señal en reposo para no falsear la distancia ni el desnivel descendido mientras se permanece detenido en pistas o colas.
 * **Persistencia y autorecuperación ante cierres del sistema:** Registro periódico en disco que permite restaurar de forma inmediata una sesión en curso en caso de que Android o iOS cierren la app por falta de memoria.
@@ -131,11 +150,13 @@ SkiApp 4.0.0 estrenó el sistema de diseño glaciar, tipografía de alta legibil
 * **Cálculo calórico metabólico:** Aplica el estándar MET adaptado a la pendiente, masa corporal y altura del deportista.
 * **Exportación en formato GPX:** Almacena la sesión en un archivo GPX para su análisis en Strava, Garmin Connect o Google Earth.
 
-### 4. Catálogo integrado de 82 estaciones (`04-catalogo-82-estaciones.png`)
-* Cobertura de 82 dominios esquiables en Europa:
+### 4. Catálogo integrado de 83 grafos (`04-catalogo-82-estaciones.png`)
+* Cobertura de 83 grafos (82 estaciones reales y 1 red de demostración):
   * **31 estaciones en España:** Pirineo Aragonés y Catalán, Cordillera Cantábrica, Sistema Central, Sistema Ibérico y Sierra Nevada.
   * **48 estaciones en Italia:** Cobertura de Dolomiti Superski, Valle de Aosta, Lombardía, Piamonte, Trentino, Alto Adigio, Friuli y Apeninos.
-  * **2 dominios en Francia:** Les 3 Vallées (638 km de pistas) y Alpe d'Huez (182 km).
+  * **2 dominios en Francia:** Les 3 Vallées (638 km de pistas) y Alpe d'Huez (182 km).
+  * **1 estación en China:** Beidahu (Jilin, 59,6 km de pistas y 16 remontes).
+  * **1 red de demostración:** Alpine Valley Resort.
 * **Precarga íntegra sin conexión:** Toda la información topológica viaja en el paquete de instalación, sin requerir descargas adicionales en destino.
 
 ### 5. Perfil, Ajustes, Acerca de y actualizador OTA (`05-perfil-y-actualizador-ota.png`)
@@ -149,7 +170,7 @@ SkiApp 4.0.0 estrenó el sistema de diseño glaciar, tipografía de alta legibil
 
 ---
 
-## Catálogo completo de 82 estaciones de esquí
+## Catálogo completo de 83 grafos (82 estaciones y red de demostración)
 
 <details>
 <summary><b>Ver las 31 estaciones de esquí de España (Desplegar)</b></summary>
@@ -256,22 +277,32 @@ SkiApp 4.0.0 estrenó el sistema de diseño glaciar, tipografía de alta legibil
 
 </details>
 
+<details>
+<summary><b>Ver la estación de China y la red de demostración (Desplegar)</b></summary>
+
+| Estación o grafo | Región o tipo | Dominio esquiable | Remontes | Cotas (mín - máx) | Desnivel |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **Beidahu** | Jilin (China) | 59,6 km | 16 | 506 m - 1.398 m | 892 m |
+| **Alpine Valley Resort** | Red de demostración | Entorno de prueba | Red demo | Uso de prueba | Uso de prueba |
+
+</details>
+
 ---
 
 ## Guía de instalación y actualización OTA
 
 ### Instalación en Android
 
-1. **Descarga el archivo APK:** Abre el enlace de la [versión v4.1.1](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.1.1/SkiApp-v4.1.1.apk).
+1. **Descarga el archivo APK:** Abre el enlace de la [versión v4.2.0](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.2.0/SkiApp-v4.2.0.apk).
 2. **Autoriza orígenes externos:** Si Android solicita confirmación de seguridad para paquetes descargados fuera de la tienda oficial, concede permiso al navegador o administrador de archivos.
 3. **Completa la instalación:** Pulsa sobre el archivo para iniciar la aplicación y comenzar la navegación.
 
-### Instalación en iPhone / iOS (`SkiApp-iOS-v4.1.1.ipa`)
+### Instalación en iPhone / iOS (`SkiApp-iOS-v4.2.0.ipa`)
 
 El paquete para iOS es compatible con iOS 16.0 o versiones posteriores en iPhone. Puedes cargar el archivo `.ipa` mediante soluciones reconocidas:
 
 1. **AltStore o SideStore:**
-   - Descarga el archivo `SkiApp-iOS-v4.1.1.ipa` desde [GitHub Releases](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.1.1/SkiApp-iOS-v4.1.1.ipa).
+   - Descarga el archivo `SkiApp-iOS-v4.2.0.ipa` desde [GitHub Releases](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.2.0/SkiApp-iOS-v4.2.0.ipa).
    - En la aplicación AltStore o SideStore, pulsa el botón `+` en la pestaña de aplicaciones y selecciona el fichero `.ipa`.
 2. **TrollStore:**
    - En terminales compatibles con TrollStore, descarga el archivo e instálalo para un uso continuado sin caducidad de firma de 7 días.
@@ -296,4 +327,5 @@ El paquete para iOS es compatible con iOS 16.0 o versiones posteriores en iPhone
 * **Código fuente de la aplicación:** [RHerAle/ski-app](https://github.com/RHerAle/ski-app)
 * **Motor de navegación topológica:** [RHerAle/SkiNav](https://github.com/RHerAle/SkiNav)
 * **Motor de telemetría y registro GPS:** [RHerAle/SkiTracker](https://github.com/RHerAle/SkiTracker)
-* **Datos cartográficos y de estaciones:** OpenStreetMap y Open Database License ([ODbL-1.0](https://opendatacommons.org/licenses/odbl/)).
+* **Datos cartográficos y de estaciones:** OpenStreetMap bajo Open Database License ([ODbL 1.0](https://opendatacommons.org/licenses/odbl/)).
+* **Modelo digital de elevaciones:** Copernicus GLO-30 (*produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved*).
