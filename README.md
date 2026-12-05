@@ -1,8 +1,8 @@
 # SkiApp: Navegador de pistas y grabador GPS para esquiadores
 
-[![Última versión](https://img.shields.io/badge/Versi%C3%B3n-v4.3.1-0B5F63)](https://github.com/RHerAle/SkiApp-Releases/releases/tag/v4.3.1)
-[![Android](https://img.shields.io/badge/Android-8.0%2B%20(Oreo%20a%2016)-34D399?logo=android&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.1/SkiApp-v4.3.1.apk)
-[![iOS](https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.1/SkiApp-iOS-v4.3.1.ipa)
+[![Última versión](https://img.shields.io/badge/Versi%C3%B3n-v4.3.2-0B5F63)](https://github.com/RHerAle/SkiApp-Releases/releases/tag/v4.3.2)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20(Oreo%20a%2016)-34D399?logo=android&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.2/SkiApp-v4.3.2.apk)
+[![iOS](https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.2/SkiApp-iOS-v4.3.2.ipa)
 [![Grafos](https://img.shields.io/badge/Grafos-83%20(82%20estaciones)-0284C7)](https://github.com/RHerAle/SkiApp-Releases#cat%C3%A1logo-completo-de-83-grafos-82-estaciones-y-red-de-demostraci%C3%B3n)
 [![Sin conexión](https://img.shields.io/badge/Sin%20conexi%C3%B3n-100%25%20A*-F59E0B)](https://github.com/RHerAle/SkiNav)
 [![Licencia de datos](https://img.shields.io/badge/Datos-ODbL--1.0%20%2B%20Copernicus-64748B)](https://opendatacommons.org/licenses/odbl/)
@@ -20,6 +20,23 @@ En estaciones de esquí de gran extensión como Baqueira Beret, Les 3 Vallées, 
 4. **Horarios de Ski Bus:** Conectar sectores distantes mediante lanzaderas por carretera exige conocer la hora exacta de salida sin esperas bajo el frío.
 
 SkiApp resuelve estas situaciones en tu teléfono móvil sin requerir conexión de datos.
+
+---
+
+## Novedades de la versión 4.3.2
+
+SkiApp 4.3.2 es una actualización de mantenimiento para Android e iOS que conserva marcada la pestaña activa en pantallas hijas y desactiva el contraste alto al elegir el tema oscuro o del sistema en Ajustes.
+
+### Enlaces de descarga oficial
+
+* **Paquete Android:** [SkiApp-v4.3.2.apk](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.2/SkiApp-v4.3.2.apk) (4,87 MB, 4.874.396 bytes, SHA-256: `6e33dff81a06486d5aedee90b7bad559dfa9eb620faa937b0b8832c69e66e93c`)
+* **Paquete iOS:** [SkiApp-iOS-v4.3.2.ipa](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.2/SkiApp-iOS-v4.3.2.ipa) (3,34 MB, 3.343.466 bytes, SHA-256: `321fa044d94f137b636277429bba67d4693e70e7c59dcbad526e4f8b77ae9dda`)
+
+### Correcciones de la versión 4.3.2
+
+* **Pestaña activa en pantallas hijas:** Mantiene seleccionada la pestaña correspondiente al navegar a destinos hijos (`Ajustes`, `Acerca`, `Licencias`, `Detalle`, `Cortes`) y tras recrear la actividad, además de volver a la raíz de la pestaña al pulsarla de nuevo.
+* **Contraste alto y tema en Ajustes:** Desactiva el modo de contraste alto (`exterior`) al elegir «Oscuro» o «Como el sistema» en Ajustes tanto en Android como en iOS.
+* **Paridad de versión en iOS:** Actualiza la numeración de compilación (`4.3.2`, `CFBundleVersion = 12`) para mantener alineados ambos paquetes.
 
 ---
 
@@ -329,16 +346,16 @@ SkiApp 4.0.0 estrenó el sistema de diseño glaciar, tipografía de alta legibil
 
 ### Instalación en Android
 
-1. **Descarga el archivo APK:** Abre el enlace de la [versión v4.3.1](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.1/SkiApp-v4.3.1.apk).
+1. **Descarga el archivo APK:** Abre el enlace de la [versión v4.3.2](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.2/SkiApp-v4.3.2.apk).
 2. **Autoriza orígenes externos:** Si Android solicita confirmación de seguridad para paquetes descargados fuera de la tienda oficial, concede permiso al navegador o administrador de archivos.
 3. **Completa la instalación:** Pulsa sobre el archivo para iniciar la aplicación y comenzar la navegación.
 
-### Instalación en iPhone / iOS (`SkiApp-iOS-v4.3.1.ipa`)
+### Instalación en iPhone / iOS (`SkiApp-iOS-v4.3.2.ipa`)
 
 El paquete para iOS es compatible con iOS 16.0 o versiones posteriores en iPhone. Puedes cargar el archivo `.ipa` mediante soluciones reconocidas:
 
 1. **AltStore o SideStore:**
-   - Descarga el archivo `SkiApp-iOS-v4.3.1.ipa` desde [GitHub Releases](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.1/SkiApp-iOS-v4.3.1.ipa).
+   - Descarga el archivo `SkiApp-iOS-v4.3.2.ipa` desde [GitHub Releases](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.3.2/SkiApp-iOS-v4.3.2.ipa).
    - En la aplicación AltStore o SideStore, pulsa el botón `+` en la pestaña de aplicaciones y selecciona el fichero `.ipa`.
 2. **TrollStore:**
    - En terminales compatibles con TrollStore, descarga el archivo e instálalo para un uso continuado sin caducidad de firma de 7 días.
