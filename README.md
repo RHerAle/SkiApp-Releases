@@ -1,8 +1,8 @@
 # SkiApp: Navegador de pistas y grabador GPS para esquiadores
 
-[![Última versión](https://img.shields.io/badge/Versi%C3%B3n-v4.5.0-0B5F63)](https://github.com/RHerAle/SkiApp-Releases/releases/tag/v4.5.0)
-[![Android](https://img.shields.io/badge/Android-8.0%2B%20(Oreo%20a%2016)-34D399?logo=android&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.5.0/SkiApp-v4.5.0.apk)
-[![iOS](https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.5.0/SkiApp-iOS-v4.5.0.ipa)
+[![Última versión](https://img.shields.io/badge/Versi%C3%B3n-v4.6.0-0B5F63)](https://github.com/RHerAle/SkiApp-Releases/releases/tag/v4.6.0)
+[![Android](https://img.shields.io/badge/Android-8.0%2B%20(Oreo%20a%2016)-34D399?logo=android&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.6.0/SkiApp-v4.6.0.apk)
+[![iOS](https://img.shields.io/badge/iOS-16.0%2B-000000?logo=apple&logoColor=white)](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.6.0/SkiApp-iOS-v4.6.0.ipa)
 [![Grafos](https://img.shields.io/badge/Grafos-83%20(82%20estaciones)-0284C7)](https://github.com/RHerAle/SkiApp-Releases#cat%C3%A1logo-completo-de-83-grafos-82-estaciones-y-red-de-demostraci%C3%B3n)
 [![Sin conexión](https://img.shields.io/badge/Sin%20conexi%C3%B3n-100%25%20A*-F59E0B)](https://github.com/RHerAle/SkiNav)
 [![Licencia de datos](https://img.shields.io/badge/Datos-ODbL--1.0%20%2B%20Copernicus-64748B)](https://opendatacommons.org/licenses/odbl/)
@@ -20,6 +20,25 @@ En estaciones de esquí de gran extensión como Baqueira Beret, Les 3 Vallées, 
 4. **Horarios de Ski Bus:** Conectar sectores distantes mediante lanzaderas por carretera exige conocer la hora exacta de salida sin esperas bajo el frío.
 
 SkiApp resuelve estas situaciones en tu teléfono móvil sin requerir conexión de datos.
+
+---
+
+## Novedades de la versión 4.6.0
+
+SkiApp 4.6.0 incorpora el Nivel 1 de puntos de quedada compartibles por enlace en Android e iOS, con cálculo de ruta según el nivel guardado y soporte en mapa 2D y visor 3D.
+
+### Enlaces de descarga oficial
+
+* **Paquete Android:** [SkiApp-v4.6.0.apk](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.6.0/SkiApp-v4.6.0.apk) (5,19 MB, 5.191.685 bytes, SHA-256: `6727fa271296eee9a0fdc74ece272344570a00e048510012a69f9098059368e3`)
+* **Paquete iOS:** [SkiApp-iOS-v4.6.0.ipa](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.6.0/SkiApp-iOS-v4.6.0.ipa) (3,91 MB, 3.911.336 bytes, SHA-256: `edef8fe58de71499c9a10e8f9e9514559dc4b66dbb50e5de3dd0dc11ad493b15`)
+
+### Nuevas características de la versión 4.6.0
+
+* **Puntos de quedada compartibles por enlace (Nivel 1):** permite crear y compartir un punto de encuentro en Android e iOS con etiqueta, hora, nota opcional y nombre de quien convoca mediante enlaces `https://rherale.github.io/SkiApp-Releases/quedar` o `skiapp://quedar`.
+* **Cálculo automático según nivel guardado:** al abrir un enlace en SkiApp, la aplicación resuelve la estación y el nodo más próximo y calcula la ruta y la hora estimada de llegada conforme a la dificultad máxima guardada por cada esquiador.
+* **Soporte en mapa 2D y visor 3D:** muestra el pin diferenciado del punto de encuentro sobre el mapa 2D (`PintorMapa` en Android y `MapaKit` en iOS) y en la escena 3D (`Escena3d`, `Escena3D` y `visor3d.js`).
+* **Puente estático clicable:** la página estática en `https://rherale.github.io/SkiApp-Releases/quedar` muestra los datos de la quedada sin requerir servidor y ofrece un enlace clicable para abrirla en SkiApp.
+* **Numeración de versión:** actualiza Android (`4.6.0`, `versionCode = 17`) e iOS (`4.6.0`, `CFBundleVersion = 17`).
 
 ---
 
@@ -419,16 +438,16 @@ SkiApp 4.0.0 estrenó el sistema de diseño glaciar, tipografía de alta legibil
 
 ### Instalación en Android
 
-1. **Descarga el archivo APK:** Abre el enlace de la [versión v4.5.0](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.5.0/SkiApp-v4.5.0.apk).
+1. **Descarga el archivo APK:** Abre el enlace de la [versión v4.6.0](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.6.0/SkiApp-v4.6.0.apk).
 2. **Autoriza orígenes externos:** Si Android solicita confirmación de seguridad para paquetes descargados fuera de la tienda oficial, concede permiso al navegador o administrador de archivos.
 3. **Completa la instalación:** Pulsa sobre el archivo para iniciar la aplicación y comenzar la navegación.
 
-### Instalación en iPhone / iOS (`SkiApp-iOS-v4.5.0.ipa`)
+### Instalación en iPhone / iOS (`SkiApp-iOS-v4.6.0.ipa`)
 
 El paquete para iOS es compatible con iOS 16.0 o versiones posteriores en iPhone. Puedes cargar el archivo `.ipa` mediante soluciones reconocidas:
 
 1. **AltStore o SideStore:**
-   - Descarga el archivo `SkiApp-iOS-v4.5.0.ipa` desde [GitHub Releases](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.5.0/SkiApp-iOS-v4.5.0.ipa).
+   - Descarga el archivo `SkiApp-iOS-v4.6.0.ipa` desde [GitHub Releases](https://github.com/RHerAle/SkiApp-Releases/releases/download/v4.6.0/SkiApp-iOS-v4.6.0.ipa).
    - En la aplicación AltStore o SideStore, pulsa el botón `+` en la pestaña de aplicaciones y selecciona el fichero `.ipa`.
 2. **TrollStore:**
    - En terminales compatibles con TrollStore, descarga el archivo e instálalo para un uso continuado sin caducidad de firma de 7 días.
